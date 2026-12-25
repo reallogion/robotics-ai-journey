@@ -34,7 +34,7 @@ A tick means I can use it and explain it.
 - [x] if / else conditions
 - [x] for and while loops
 - [x] Functions
-- [ ] Reading and writing files
+- [x] Reading and writing files
 - [ ] Error handling (try / except)
 - [ ] Modules and imports
 - [ ] NumPy arrays
